@@ -1,0 +1,13 @@
+[project]
+name = "newcomers"
+
+version = "1.0.0"
+
+dependencies = [
+    "mysql.connector",
+    "python-dotenv",
+    "matplotlib"
+]
+
+[tool.setuptools]
+py-modules = []
